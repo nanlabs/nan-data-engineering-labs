@@ -11,7 +11,7 @@ duckdb>=2.0.1
 
 # Apache Spark (PySpark local)
 pyspark<=4.3.0,>=4.3.0
-delta-spark>=4.4.1
+delta-spark>=4.5.0
 
 # Data Quality
 great-expectations>=1.24.1
