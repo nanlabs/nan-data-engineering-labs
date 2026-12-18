@@ -22,7 +22,7 @@ kafka-python>=3.0.13
 confluent-kafka>=2.16.2
 
 # Workflow Orchestration
-apache-airflow>=3.4.0
+apache-airflow>=3.4.1
 
 # Infrastructure as Code
 terraform-compliance>=1.17.2
