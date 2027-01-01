@@ -38,7 +38,7 @@ faker>=40.83.0
 mimesis>=23.0.0
 
 # Utilities
-python-dotenv>=1.2.4
+python-dotenv>=1.2.5
 pyyaml>=6.0.5
 jsonschema>=4.26.0
 requests>=2.34.2
